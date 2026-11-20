@@ -1,0 +1,7 @@
+/* kabar.css — khusus kabar.html */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{min-height:40px;padding:.4rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 .95rem var(--font-body);cursor:pointer}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
+.kabar-list{margin-top:1.5rem}
+.kabar-kosong{padding-block:1.5rem;border-top:1px solid var(--line);color:var(--muted)}

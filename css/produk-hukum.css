@@ -1,0 +1,9 @@
+.produk-hukum-list{display:grid;gap:1rem}
+.produk-hukum-item{display:grid;grid-template-columns:180px minmax(0,1fr);gap:1rem 2rem;padding:1.5rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.produk-hukum-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem}
+.produk-hukum-tahun{font-size:.9rem;font-weight:700;color:var(--muted)}
+.produk-hukum-content h2{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.25}
+.produk-hukum-nomor{margin:0 0 .45rem;color:var(--paddy);font-size:.9rem;font-weight:700}
+.produk-hukum-ringkasan{max-width:70ch;margin:.7rem 0 1rem;color:var(--muted)}
+.produk-hukum-kosong{padding:1.5rem;border:1px solid var(--line);border-radius:10px;color:var(--muted);background:var(--surface)}
+@media(max-width:640px){.produk-hukum-item{grid-template-columns:minmax(0,1fr);gap:.8rem;padding:1.2rem}.produk-hukum-meta{justify-content:flex-start}}

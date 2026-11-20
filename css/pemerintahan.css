@@ -1,0 +1,12 @@
+/* pemerintahan.css — khusus pemerintahan.html */
+.kades{display:flex;align-items:center;gap:1.5rem;margin-top:2rem}
+.foto{flex:none;width:120px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;border-radius:50%;background:var(--sel-bg);color:var(--gold-bright);font-size:.85rem;font-weight:600}
+.foto img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.kades h3{font-size:1.6rem}
+.kades p{color:var(--muted)}
+.perangkat{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.4rem 2rem;margin:2rem 0 0;padding:0;list-style:none}
+.perangkat li{display:flex;gap:.8rem;align-items:center}
+.perangkat .berlian{margin-inline:10px 3px}
+.perangkat-foto{flex:none;width:52px;height:52px;aspect-ratio:1;border:2px solid var(--surface);border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+.perangkat strong{display:block;line-height:1.35}
+.bagian-2{margin-top:clamp(3rem,6vw,4.5rem)}

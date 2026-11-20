@@ -1,0 +1,29 @@
+Options -MultiViews
+RewriteEngine On
+
+<FilesMatch "^\.env">
+  Require all denied
+</FilesMatch>
+
+RewriteCond %{THE_REQUEST} \s/+index\.php(?:[?\s]) [NC]
+RewriteRule ^index\.php$ /beranda [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+layanan\.php(?:[?\s]) [NC]
+RewriteRule ^layanan\.php$ /kritik-saran [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+kabar\.php(?:[?\s]) [NC]
+RewriteRule ^kabar\.php$ /kabar [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+produk-hukum\.php(?:[?\s]) [NC]
+RewriteRule ^produk-hukum\.php$ /produk-hukum [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+profil\.php(?:[?\s]) [NC]
+RewriteRule ^profil\.php$ /profil [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+pemerintahan\.php(?:[?\s]) [NC]
+RewriteRule ^pemerintahan\.php$ /pemerintahan [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+kontak\.php(?:[?\s]) [NC]
+RewriteRule ^kontak\.php$ /kontak [R=301,L]
+
+RewriteRule ^beranda$ index.php [L]
+RewriteRule ^kritik-saran$ layanan.php [L]
+RewriteRule ^kabar$ kabar.php [L]
+RewriteRule ^produk-hukum$ produk-hukum.php [L]
+RewriteRule ^profil$ profil.php [L]
+RewriteRule ^pemerintahan$ pemerintahan.php [L]
+RewriteRule ^kontak$ kontak.php [L]

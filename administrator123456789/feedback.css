@@ -1,0 +1,13 @@
+.feedback-table{min-width:900px}
+.feedback-table th{white-space:nowrap}
+.feedback-table td{vertical-align:top}
+.feedback-table td:first-child{white-space:nowrap;color:#687a7c;font-size:12px}
+.feedback-whatsapp{display:block;margin-top:3px;color:#176b87;font-size:12px;white-space:nowrap}
+.feedback-tag,.feedback-status{display:inline-flex;align-items:center;padding:4px 8px;border-radius:20px;background:#edf2f1;color:#425656;font-size:11px;font-weight:700;white-space:nowrap}
+.feedback-tag-kritik{background:#fff0e8;color:#9b4523}
+.feedback-tag-saran{background:#e9f5ee;color:#276849}
+.feedback-status.is-new{background:#fff3cb;color:#765b10}
+.feedback-message{min-width:230px;max-width:430px;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+.feedback-actions{min-width:150px}
+.feedback-actions form{display:inline-block}
+.feedback-actions .btn{padding:7px 9px;font-size:11px}

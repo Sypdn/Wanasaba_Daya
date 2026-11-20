@@ -1,0 +1,48 @@
+/* beranda.css — khusus index.html */
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--hero-ink);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0 0 118px;z-index:-1;background:linear-gradient(90deg,rgba(15,22,48,.88) 0%,rgba(15,22,48,.7) 46%,rgba(15,22,48,.3) 100%),url("../KantorDesa.jpeg") center 48%/cover no-repeat}
+.hero-in{position:relative;z-index:1;padding-top:clamp(3rem,9vw,6.5rem);padding-bottom:calc(118px + 3rem)}
+.hero h1{font-size:clamp(2.6rem,11vw,7.5rem);line-height:1;letter-spacing:-.02em;margin-bottom:1.4rem}
+.hero .lead{max-width:46ch;font-size:clamp(1.05rem,2.2vw,1.25rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+
+.motif{position:absolute;right:-4%;top:50%;width:min(52vw,560px);transform:translateY(-58%);opacity:.3;pointer-events:none}
+.motif path{fill:none;stroke:var(--gold);stroke-width:2}
+.motif .core{fill:var(--gold)}
+@media (max-width:760px){.motif{display:none}.hero::before{background:linear-gradient(90deg,rgba(15,22,48,.78),rgba(15,22,48,.48)),url("../KantorDesa.jpeg") center/cover no-repeat}}
+
+/* pita tenun tinggi (2 baris motif) yang "ditenun" sekali saat halaman dibuka */
+.hero .tenun{position:absolute;left:0;right:0;bottom:0;height:118px;background-repeat:repeat;clip-path:inset(0 100% 0 0);animation:weave 1.6s .25s ease-out forwards}
+@keyframes weave{to{clip-path:inset(0 0 0 0)}}
+
+.population{padding-block:2.5rem}
+.population h2{font-size:1.65rem}
+.population-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.75rem;margin-top:1.35rem}
+.population-item{display:flex;flex-direction:column;justify-content:space-between;min-height:112px;padding:1rem;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:4px}
+.population-item:nth-child(2),.population-item:nth-child(4){border-top-color:var(--paddy)}
+.population-item:nth-child(3),.population-item:nth-child(5){border-top-color:var(--hero)}
+.population-item span{font-size:.83rem;font-weight:600;color:var(--muted);line-height:1.35}
+.population-item strong{margin-top:.65rem;font-family:var(--font-display);font-size:2rem;font-weight:400;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+@media (max-width:900px){.population-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.population{padding-block:2rem}.population-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}.population-item{min-height:98px;padding:.8rem}.population-item strong{font-size:1.75rem}}
+
+/* jalan pintas ke halaman lain */
+.jalan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;margin-top:2.5rem}
+.jalan-item{align-content:start;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2rem 1rem;padding-block:1.4rem;border-top:1px solid var(--line);text-decoration:none}
+.jalan-item .berlian{margin-top:.6rem}
+.jalan-item p{grid-column:2;color:var(--muted)}
+.jalan-item:hover h3{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:.25em}
+@media (max-width:760px){.jalan{grid-template-columns:minmax(0,1fr)}}
+
+.kabar-list{margin-top:1.5rem}
+.lihat-semua{margin-top:1.5rem}
+
+/* ajakan menghubungi di bagian bawah */
+.cta-band{background:var(--hero);color:var(--hero-ink)}
+.cta-band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem 3rem;padding-block:clamp(2.5rem,6vw,4rem)}
+.cta-band p{margin-top:.6rem;max-width:44ch;color:rgba(244,246,239,.8)}
+.cta-aksi{display:flex;flex-wrap:wrap;gap:.75rem}
+
+@media (prefers-reduced-motion: reduce){
+  .hero .tenun{animation:none;clip-path:none}
+}

@@ -1,0 +1,35 @@
+/* Formulir publik Kritik & Saran */
+.feedback-section{padding-block:clamp(3rem,7vw,5rem)}
+.feedback-layout{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:clamp(2rem,7vw,6rem);align-items:start}
+.feedback-aside{position:sticky;top:120px;padding:clamp(1.4rem,3vw,2rem);background:var(--hero);color:var(--hero-ink);border-left:4px solid var(--gold-bright);border-radius:4px}
+.feedback-kicker{display:inline-flex;align-items:center;min-height:28px;margin-bottom:1rem;padding:.25rem .6rem;background:rgba(227,176,75,.14);color:var(--gold-bright);font-size:.7rem;font-weight:700;letter-spacing:.08em}
+.feedback-aside h2{max-width:12ch;font-size:clamp(2rem,4vw,3rem);line-height:1.08}
+.feedback-aside p{max-width:38ch;margin-top:1rem;color:rgba(244,246,239,.78)}
+.feedback-form-wrap{min-width:0}
+.feedback-form{padding:clamp(1.25rem,3vw,2rem);background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:4px;box-shadow:0 12px 32px rgba(22,26,46,.06)}
+.feedback-form-heading{margin-bottom:1.4rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.feedback-form-heading>span{display:block;margin-bottom:.35rem;color:var(--paddy);font-size:.68rem;font-weight:700;letter-spacing:.08em}
+.feedback-form-heading h3{font-size:1.45rem}
+.feedback-form-heading p{margin-top:.35rem;color:var(--muted);font-size:.9rem}
+.feedback-contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.feedback-contact-grid .field{min-width:0}
+.feedback-form .field{margin-bottom:1.2rem}
+.feedback-form .field label,.feedback-category legend{display:block;margin-bottom:.45rem;font-size:.92rem;font-weight:700}
+.feedback-form input:not([type="radio"]),.feedback-form textarea{display:block;width:100%;min-height:48px;padding:.75rem .85rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}
+.feedback-form textarea{min-height:160px;resize:vertical}
+.feedback-form input:focus,.feedback-form textarea:focus{outline:2px solid var(--focus);outline-offset:1px}
+.feedback-form .field small{display:block;margin-top:.35rem;color:var(--muted);font-size:.8rem}
+.feedback-category{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;border:0;padding:0;margin:0 0 1.2rem}
+.feedback-category legend{width:100%;padding:0}
+.feedback-category label{position:relative;cursor:pointer}
+.feedback-category input{position:absolute;opacity:0;inset:0}
+.feedback-category span{display:grid;place-items:center;min-height:48px;padding:.5rem 1rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-weight:600;transition:background-color .15s,border-color .15s,color .15s}
+.feedback-category input:checked+span{border-color:var(--hero);background:var(--hero);color:var(--hero-ink)}
+.feedback-category input:focus-visible+span{outline:3px solid var(--focus);outline-offset:3px}
+.feedback-submit{display:flex;width:100%;min-height:50px;align-items:center;justify-content:space-between;padding-inline:1.1rem;border-radius:4px}
+.feedback-submit span:last-child{font-size:1.25rem;line-height:1}
+.feedback-success,.feedback-error{display:flex;flex-direction:column;gap:.25rem;margin-bottom:1rem;padding:1rem 1.15rem;border-left:4px solid var(--paddy);background:var(--surface)}
+.feedback-success span{color:var(--muted);font-size:.9rem}
+.feedback-error{border-left-color:#a33434;color:#8c2525}
+@media(max-width:760px){.feedback-layout{grid-template-columns:minmax(0,1fr);gap:1rem}.feedback-aside{position:static;padding:1.25rem 1.35rem}.feedback-aside h2{max-width:none;font-size:2rem}}
+@media(max-width:560px){.feedback-contact-grid{grid-template-columns:minmax(0,1fr);gap:0}.feedback-contact-grid .field{margin-bottom:1rem}.feedback-form-heading{margin-bottom:1.1rem}.feedback-category{gap:.5rem}}
